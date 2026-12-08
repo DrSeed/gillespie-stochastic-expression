@@ -1,0 +1,5 @@
+promoter,k_on,k_off,k_tx,mean_sim,mean_theory,fano_sim,fano_theory,pct_cells_zero
+constitutive (Poisson),1.0,0.0,20.0,19.75,20.0,1.1,1.0,0.0
+"bursty, burst size 2",12.5,50.0,100.0,19.57,20.0,2.12,2.26,0.0
+"bursty, burst size 5",4.348,50.0,250.0,19.01,20.0,4.63,5.16,0.0
+"bursty, burst size 20",1.02,50.0,1000.0,20.12,20.0,22.16,19.84,4.3
